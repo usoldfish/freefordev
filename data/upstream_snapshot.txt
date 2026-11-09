@@ -45,11 +45,11 @@ Appish
 Application Services
 Apply.build
 Aptabase
+Archboard
 Argos
 Arize AX
 Aserto
 Atomic Mail
-Audio Enhancer
 Auth0
 Authgear
 Authress
@@ -76,6 +76,7 @@ Bencher
 Beste
 Better Stack
 BigDataCloud
+BillDog.io
 BinShare.net
 Binder
 Bitbucket
@@ -110,6 +111,7 @@ Calendar Icons Generator
 Calendarific
 Calendly
 Campaigns
+Canjean
 Canny Pigeons
 Canopy
 Canva
@@ -203,6 +205,7 @@ CurrencyScoop
 Currencyapi
 CustomJS
 CyberChef
+CyberShield Studio
 D1
 DB Designer
 DB-IP
@@ -214,8 +217,8 @@ Daestro
 Data Fetcher
 Dataimporter.io
 Datalore
+Datasense
 DatoCMS
-Datree
 DeadBro
 DeepAR
 DeepLearning.AI Short Courses
@@ -261,7 +264,6 @@ DynamicDocs
 DynamoDB
 Dynv6.com
 EMQX Serverless
-ETLR
 Earnings Feed
 Eclipse Che
 Email
@@ -280,6 +282,7 @@ Ente
 Esper
 Estuary
 EtherealMail
+EthioDeploy
 Event Grid
 Everframe
 Everything Fonts
@@ -344,6 +347,7 @@ Functions
 Future AGI
 FxRatesAPI
 GForge
+Gairė
 Gcore
 Geekflare API
 Gemfury
@@ -389,7 +393,6 @@ Hex
 HeyDeer
 HeyForm.net
 HeyRetro
-HeySpace
 Hightouch
 HimitsuShell
 HitKeep
@@ -398,12 +401,10 @@ Hook Relay
 Hook0
 Hookdeck
 Hoppscotch
-Hosting Checker
 Hotjar
 Huly
 Hygger
 Hygraph
-Hypertune
 IBM Cloud
 IFTTT
 IP Geolocation
@@ -426,6 +427,7 @@ Infisical
 InfluxDB
 Inngest
 Insomnia
+InstaBox
 InstallOnAir
 Integrately
 IntenseDebate
@@ -529,7 +531,6 @@ MergeMe
 Mergify
 Metalama
 Metashot
-MeuScrum
 Microsoft 365 Developer Program
 Microsoft Ajax
 Microsoft Azure
@@ -652,9 +653,9 @@ Proton Drive
 Proton Mail
 Proton Pass
 Proxmint GeoIP
-ProxySentry
 Public Cloud Threat Intelligence
 Publora
+Pug
 Pullflow
 Pulse.red
 Pulsetic
@@ -676,6 +677,8 @@ Raindrop.io
 ReTool
 Reactflow.com
 Reactive Resume
+RealUptime
+RealUptime Errors
 RedHat for Developers
 RedirHub
 Reducto
@@ -743,6 +746,7 @@ Sherlo
 ShipStatic
 Shipfox
 Shortcut
+Shotlane
 Shotpipe
 Showtime
 Sign
@@ -763,7 +767,6 @@ Smart Grow Logs
 Smart Grow Vault
 SmartParse
 Smartcar API
-SnapAPI
 SnapDeploy
 SnapEnv
 SnapShooter
@@ -816,7 +819,6 @@ Tavily AI
 TeamSort
 Teamcamp
 Teamhood
-Teaminal
 Teamplify
 Telegram
 TeleportHQ
@@ -835,6 +837,7 @@ The Odin Project
 The Vibe Hosting
 Themeselection
 TimeCamp
+TimeLogic API
 TinaCMS
 TinyMCE
 Tinybird
@@ -844,6 +847,7 @@ Toggled.dev
 Tolgee
 Tomorrow.io Weather API
 ToolJet
+Topscan.me
 TraceLog
 TrackWith Dicloud
 Trackingplan
@@ -860,7 +864,6 @@ UI Bakery
 UI Verify
 UNPKG
 URLpipe
-UUID Generator
 UXtweak.com
 Umami
 UniRateAPI
@@ -868,10 +871,13 @@ Unicorn Platform
 Unitpost
 Unkey
 Updrafts.app
+Uppcoder
 Upstash
 UptimeObserver.com
 UptimeRobot
+UsageRail
 UseWebhook.com
+UserJot
 UserNote
 Utterances
 VPS Snaps
@@ -911,7 +917,6 @@ Webvizio
 Weights & Biases
 What Is My IP
 What The Diff
-Whitespace
 Wiki
 Wikifactory
 WishKit
@@ -930,7 +935,6 @@ YepCode
 Yodiz
 YouTrack
 ZITADEL Cloud
-Zeitio
 Zenable
 Zeplin
 Zero Trust & SASE
@@ -973,7 +977,6 @@ bonsai.io
 boomurl
 bootstrapcdn.com
 borgbase.com
-buddy.works
 bugfender.com
 bugsnag.com
 build.opensuse.org
@@ -1045,6 +1048,7 @@ element.io
 elmah.io
 embed.ly
 encore.dev
+evalship
 evernote.com
 eversql.com
 everystep-automation.com
@@ -1103,6 +1107,7 @@ howuku.com
 httpSMS
 huaweicloud.com
 huggingface.co
+hypermonitors.com
 hyperserve.io
 icedrive.net
 image-charts.com
@@ -1193,6 +1198,7 @@ nitropack.io
 noip
 noip.at
 nominatim.org
+nosocial Embed API
 npoint.io
 ntail.io
 numverify
@@ -1292,10 +1298,9 @@ stackblitz.com
 stadiamaps.com
 stateofpixel
 statically.io
-staticforms.xyz
+staticforms.dev
 statuscake.com
 statusgator.com
-supaguard.app
 superfeedr.com
 superlog.sh
 surge.sh
@@ -1350,6 +1355,7 @@ webhookrelay.com
 webpushr
 websitepulse.com
 weserv
+whatayarn
 whereby.com
 whimsical.com
 windmill.dev
