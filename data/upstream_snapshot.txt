@@ -20,6 +20,7 @@ AgileHero
 AhaSend
 Aiven
 AlertKick
+Alias Email
 AliasMail
 AllRatesToday
 AlphaAI
@@ -43,7 +44,6 @@ Appho.st
 Appinvento
 Appish
 Application Services
-Apply.build
 Aptabase
 Archboard
 Argos
@@ -63,6 +63,7 @@ Azure DevOps
 Azure Kubernetes Service
 Azure Pipelines
 BBEdit
+Backforms
 Backlog
 BackupDrill
 Bandwidth
@@ -72,6 +73,7 @@ BearBlog
 Bearer
 Beeceptor
 Befonts
+Beliq
 Bencher
 Beste
 Better Stack
@@ -99,7 +101,6 @@ BudiBase
 BugBug
 Bugsink
 Buildkite
-Bump
 Bunny
 Burnermail
 Buttondown
@@ -119,7 +120,6 @@ CarAPI.dev
 Catalyst by Zoho
 CatchDoms
 CatchJS.com
-Census
 Cerbos Hub
 CertAvert
 CertKit
@@ -132,7 +132,7 @@ Choreo
 ChromeRemoteDesktop
 Churnkey
 CircleCI
-Cisco Networking Academy, Skills for All
+Cisco Networking Academy
 Clair
 Clappia
 Clerk
@@ -170,9 +170,7 @@ Cognitive Services
 Cohesivity
 Comet Opik
 CometML
-CommandBar
 Commerce Layer
-Compare JSON
 Components.studio
 Composio
 Concord
@@ -200,8 +198,8 @@ Crystallize
 Cube
 CurlHub
 CurrencyApi
+CurrencyBeacon
 CurrencyFreaks
-CurrencyScoop
 Currencyapi
 CustomJS
 CyberChef
@@ -213,6 +211,7 @@ DJ Checkup
 DMARCmetric
 DNSExit
 DNSHE
+DNSvivo
 Daestro
 Data Fetcher
 Dataimporter.io
@@ -224,8 +223,6 @@ DeepAR
 DeepLearning.AI Short Courses
 DeepSource
 Deepnote
-Deno Deploy
-Dependabot
 Deplexo
 Descope
 Desk
@@ -301,6 +298,7 @@ Fibo
 FileShot.io
 Financial Data
 Firecrawl
+FiveTran
 Fizzy
 Flagpool
 Flagsmith
@@ -311,7 +309,6 @@ FlutLab
 Flutter Flow
 FlutterFlow
 Font Squirrel
-Font of web
 FontGet
 Fontsensei
 Fontshare
@@ -378,6 +375,8 @@ Google Fonts
 Grafana Cloud
 GraphComment
 GraphQL Inspector
+GravEx Chat
+Groundmail
 GrowthBook
 HS Ping
 Hackmd.io
@@ -390,6 +389,7 @@ Helploom
 HeroTofu.com
 Hetzner
 Hex
+Hexclave
 HeyDeer
 HeyForm.net
 HeyRetro
@@ -494,7 +494,6 @@ Localit
 Lockitbot
 Loco
 LogRocket.com
-LogSpot
 LoginLlama
 Logo.dev
 Logto
@@ -504,12 +503,12 @@ Lumenfall.ai
 MConverter
 MDB GO
 MIT OpenCourseWare
-Mailcheck.ai
 Maildroppa
 MailerLite.com
 MailerSend.com
 Maileroo
 Mailjet
+Mailkube
 Mailtrap.io
 Make
 Makeform
@@ -596,6 +595,7 @@ Orbisearch
 Orshot
 Ory
 Otterwatch
+Out Plane
 Ownkube
 PDF-API.io
 PDFBolt
@@ -626,6 +626,7 @@ PingWise
 Pinggy
 Pingmeter.com
 Pingram.io
+Pingzen
 Pingzo
 Pixela
 Plane
@@ -669,7 +670,6 @@ Quant Ux
 Queues
 QuickChart
 QuickType.io
-Quidlo Timesheets
 R2
 ROIC.ai
 Radmin VPN
@@ -683,6 +683,7 @@ RedHat for Developers
 RedirHub
 Reducto
 Reezn.io
+Reliant
 Reloop
 Relvato
 RemSupp
@@ -701,13 +702,14 @@ Resend
 Revdoku
 RevenueCat
 ReviveDB
-Revolt.chat
 RightFeature
+Rizamo
 Roadmap.sh
 Rocket.Chat
 RocketGit
 Rollgate
 Row Zero
+RudderStack
 RunMat
 RunMyJob
 Runframe
@@ -774,16 +776,18 @@ Socket
 Sofodata
 Solo
 SoloLearn
+SonarQube Cloud
 SourceForge
 Spacelift
 Splainly
+Spreelytics
 Sprints
 SqlInt
 Squidex
-Stack Auth
 StackBy
 StarDesk
 StatCounter
+Stategraph
 Static Web Apps
 Stats4U
 Statsig
@@ -791,6 +795,7 @@ StatusPile
 Staxa
 Stellate
 Stickies
+Stoat
 Storage
 Stormkit
 Storyblok
@@ -828,7 +833,6 @@ TemplateFox
 Tencent RTC
 Tenzu
 Terramate
-Terrateam
 TestTLS.com
 Testspace.com
 Texterify
@@ -877,14 +881,15 @@ UptimeObserver.com
 UptimeRobot
 UsageRail
 UseWebhook.com
+UserCheck
 UserJot
 UserNote
 Utterances
+VPNDetection
 VPS Snaps
 VSCodium
 Vaadin
 VaelMail
-Val Town
 VaocherApp QR Code Generator
 Vault
 Vercel
@@ -902,9 +907,10 @@ W3Schools
 WPJack
 Wachete
 Waitlio
-WaiverStevie.com
+WaiverCat
 Watchgoose
 Wave Terminal
+We.Team
 WeatherXu
 Web3Forms
 WebScraping.AI
@@ -994,7 +1000,7 @@ cloudamqp.com
 cloudinary.com
 cloudns.net
 cname.dev
-cocalc.com
+cocalc.ai
 codacy.com
 codecov.io
 codehooks.io
@@ -1020,7 +1026,6 @@ cypress.io
 dAppling Network
 dafont
 datadoghq.com
-datelist.io
 deSEC
 deadmanssnitch.com
 debugmail.io
@@ -1177,6 +1182,7 @@ mapbox.com
 maps.stamen.com
 maptiler.com
 marvelapp.com
+measure.sh
 meet.jit.si
 memfault.com
 meterian.io
@@ -1194,11 +1200,13 @@ newrelic.com
 nextdns.io
 ngrok.com
 nhost.io
+nip.io
 nitropack.io
 noip
 noip.at
 nominatim.org
 nosocial Embed API
+notifysphere.net
 npoint.io
 ntail.io
 numverify
@@ -1208,7 +1216,6 @@ opencagedata.com
 opengeocoding.com
 openobserve.ai
 osmnames
-otixo.com
 outsystems.com
 ovh.ie
 packagecloud.io
@@ -1247,7 +1254,7 @@ qualys.com
 quay.io
 raw.githack.com
 readme.com
-readthedocs.org
+readthedocs.com
 redbooth.com
 redirect.pizza
 redirection.io
@@ -1288,11 +1295,8 @@ skyvia.com
 slack.com
 smartforms.dev
 smartlook.com
-smartmockups.com
 snill.ai
 snippets.uilicious.com
-sonarcloud.io
-sslip.io
 ssllabs.com
 stackblitz.com
 stadiamaps.com
@@ -1329,7 +1333,6 @@ toranproxy.com
 transfernow
 transifex.com
 transloadit.com
-trashmail.com
 trello.com
 ttl.sh
 twicpics.com
