@@ -1,7 +1,7 @@
-# 每周巡检报告 2026-11-16
+# 每周巡检报告 2026-11-23
 
 - 检查链接:130 个;疑似失效:0;异常状态:1
-- 上游 free-for.dev 共 1375 条;新增 29,移除 26
+- 上游 free-for.dev 共 1393 条;新增 37,移除 19
 
 ## ⚠️ 异常状态码
 
@@ -9,61 +9,62 @@
 
 ## 🆕 上游新增服务(评估是否收录)
 
-- Alias Email
-- Backforms
-- Beliq
-- Cisco Networking Academy
-- CurrencyBeacon
-- DNSvivo
-- FiveTran
-- GravEx Chat
-- Groundmail
-- Hexclave
-- Mailkube
-- Out Plane
-- Pingzen
-- Reliant
-- Rizamo
-- RudderStack
-- SonarQube Cloud
-- Spreelytics
-- Stategraph
-- Stoat
-- UserCheck
-- VPNDetection
-- WaiverCat
-- We.Team
-- cocalc.ai
-- measure.sh
-- nip.io
-- notifysphere.net
-- readthedocs.com
+- App Engine
+- Autumn
+- BetaLobby
+- Better Stack Logs
+- BigQuery
+- Chainguard
+- Cloud Build
+- Cloud Firestore
+- Cloud Functions
+- Cloud Pub/Sub
+- Cloud Run
+- Cloud Shell
+- Cloud Storage
+- Compute Engine
+- Context.dev
+- Fivetran
+- FormTango
+- Google Kubernetes Engine
+- Kardinal
+- Lyssna
+- OnlineCompiler.io
+- QRdx
+- Raff
+- Ravion
+- Respan
+- Safety
+- Tigris
+- Umso
+- Upstream
+- Uptimeify
+- addy.io
+- ovh
+- proofline.sh
+- tridentstack.com
+- turboSMTP
+- v0
+- zoom
 
 ## 🗑️ 上游移除服务(评估是否下架)
 
-- Apply.build
-- Bump
-- Census
-- Cisco Networking Academy, Skills for All
-- CommandBar
-- Compare JSON
-- CurrencyScoop
-- Deno Deploy
-- Dependabot
-- Font of web
-- LogSpot
-- Mailcheck.ai
-- Quidlo Timesheets
-- Revolt.chat
-- Stack Auth
-- Terrateam
-- Val Town
-- WaiverStevie.com
-- cocalc.com
-- datelist.io
-- otixo.com
-- readthedocs.org
-- smartmockups.com
-- sonarcloud.io
-- sslip.io
-- trashmail.com
+- AnonAddy
+- Bearer
+- Exchange Rate API
+- FiveTran
+- Keywords AI
+- LocalCert
+- RequestBin.com
+- SignupVet
+- Tugboat
+- Weights & Biases
+- flightcontrol.dev
+- hyperserve.io
+- landen.co
+- logtail.com
+- ovh.ie
+- pyup.io
+- usabilityhub.com
+- v0.dev
+- zoom.us

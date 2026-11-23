@@ -28,7 +28,6 @@ Alwaysdata
 Amazon Web Services
 Android Studio
 AndroidFileHost
-AnonAddy
 Antideo
 AnyDesk
 AnyHook
@@ -37,6 +36,7 @@ Apache Netbeans
 ApiFlash
 Apify
 App AI Gateway
+App Engine
 App Service
 AppFit
 Appetize
@@ -55,6 +55,7 @@ Authgear
 Authress
 Authy
 AutoLocalise.com
+Autumn
 Avo
 Awardspace.com
 Axiom
@@ -70,14 +71,16 @@ Bandwidth
 Basecamp
 Beampipe.io
 BearBlog
-Bearer
 Beeceptor
 Befonts
 Beliq
 Bencher
 Beste
+BetaLobby
 Better Stack
+Better Stack Logs
 BigDataCloud
+BigQuery
 BillDog.io
 BinShare.net
 Binder
@@ -125,6 +128,7 @@ CertAvert
 CertKit
 CertObserver CT Search
 CertPost
+Chainguard
 Chanty.com
 Checkly
 Checkout
@@ -142,7 +146,14 @@ Cliq
 Clockify
 Clockwork Micro
 Cloud 66
+Cloud Build
 Cloud Cost Analyzer
+Cloud Firestore
+Cloud Functions
+Cloud Pub/Sub
+Cloud Run
+Cloud Shell
+Cloud Storage
 Cloud-IAM
 CloudCertPrep
 CloudFront
@@ -173,6 +184,7 @@ CometML
 Commerce Layer
 Components.studio
 Composio
+Compute Engine
 Concord
 Conduit
 ConfigCat
@@ -181,6 +193,7 @@ Connect
 Contact.do
 Container Registry Service
 Contentful
+Context.dev
 Conversion Tools
 Cookiefirst
 Core Web Vitals History
@@ -284,7 +297,6 @@ Event Grid
 Everframe
 Everything Fonts
 Excalidraw
-Exchange Rate API
 Exercism
 Expensify
 Export SDK
@@ -298,7 +310,7 @@ Fibo
 FileShot.io
 Financial Data
 Firecrawl
-FiveTran
+Fivetran
 Fizzy
 Flagpool
 Flagsmith
@@ -317,6 +329,7 @@ Form Plume
 Form.taxi
 FormKeep.com
 FormNX
+FormTango
 Formboost.app
 Formcarry.com
 Formester.com
@@ -372,6 +385,7 @@ Google Analytics
 Google Cloud Platform
 Google Colab
 Google Fonts
+Google Kubernetes Engine
 Grafana Cloud
 GraphComment
 GraphQL Inspector
@@ -452,11 +466,11 @@ Jsonpage
 JustBlogged
 Kaggle
 KaiMail
+Kardinal
 Keeper.sh
 Keploy
 Ketch
 Keybase
-Keywords AI
 Khan Academy
 Killer Coda
 Kinde
@@ -486,7 +500,6 @@ Linkinize
 LiveCodes
 Load Balancer
 Loadly
-LocalCert
 LocalOps
 LocalXpose
 Localhero.ai
@@ -500,6 +513,7 @@ Logto
 Lucid Forms
 Lucidchart
 Lumenfall.ai
+Lyssna
 MConverter
 MDB GO
 MIT OpenCourseWare
@@ -581,6 +595,7 @@ OCR.Space
 Okta
 OneCompiler
 OneSignal
+OnlineCompiler.io
 OnlineGDB
 OnlineInterview.io
 OnlineOrNot.com
@@ -662,6 +677,7 @@ Pulse.red
 Pulsetic
 Pulumi
 Pumble
+QRdx
 QRtracer
 Qdrant
 Qoddi
@@ -673,7 +689,9 @@ QuickType.io
 R2
 ROIC.ai
 Radmin VPN
+Raff
 Raindrop.io
+Ravion
 ReTool
 Reactflow.com
 Reactive Resume
@@ -696,9 +714,9 @@ RepoForge
 Repohistory
 ReportGPT
 ReqBin
-RequestBin.com
 Requestly
 Resend
+Respan
 Revdoku
 RevenueCat
 ReviveDB
@@ -724,6 +742,7 @@ SQS
 SSR (Server-side Rendering) Checker
 SVGicons.com
 SYNCDATE
+Safety
 Sample Files
 Sanity.io
 Scalekit
@@ -752,7 +771,6 @@ Shotlane
 Shotpipe
 Showtime
 Sign
-SignupVet
 SikkerKey
 Simple Observability
 SimpleBackups.com
@@ -840,6 +858,7 @@ The IP API
 The Odin Project
 The Vibe Hosting
 Themeselection
+Tigris
 TimeCamp
 TimeLogic API
 TinaCMS
@@ -859,7 +878,6 @@ Transcript LOL
 Treblle
 Trigger.dev
 Trophy
-Tugboat
 Turso by ChiselStrike
 Tuta
 Tweek
@@ -870,6 +888,7 @@ UNPKG
 URLpipe
 UXtweak.com
 Umami
+Umso
 UniRateAPI
 Unicorn Platform
 Unitpost
@@ -877,8 +896,10 @@ Unkey
 Updrafts.app
 Uppcoder
 Upstash
+Upstream
 UptimeObserver.com
 UptimeRobot
+Uptimeify
 UsageRail
 UseWebhook.com
 UserCheck
@@ -920,7 +941,6 @@ Webflow
 Webhooker
 Webstudio
 Webvizio
-Weights & Biases
 What Is My IP
 What The Diff
 Wiki
@@ -955,6 +975,7 @@ Zube
 Zulip
 Zuplo
 acunote.com
+addy.io
 aikido.dev
 airtable.com
 algolia.com
@@ -1069,7 +1090,6 @@ finlight
 fivenines.io
 flaky
 flat.social
-flightcontrol.dev
 flock.com
 fonts.xz.style
 formlets.com
@@ -1113,7 +1133,6 @@ httpSMS
 huaweicloud.com
 huggingface.co
 hypermonitors.com
-hyperserve.io
 icedrive.net
 image-charts.com
 imagekit.io
@@ -1147,7 +1166,6 @@ katalon.com
 knock.app
 kogiQA
 kraken.io
-landen.co
 leiga.com
 lensdump.com
 letsencrypt.org
@@ -1168,7 +1186,6 @@ log.dog
 logflare.app
 logintc.com
 logoapi.sh
-logtail.com
 logzab.com
 lost-pixel.com
 luadns.com
@@ -1217,7 +1234,7 @@ opengeocoding.com
 openobserve.ai
 osmnames
 outsystems.com
-ovh.ie
+ovh
 packagecloud.io
 pagecrawl.io
 pagegym.com
@@ -1243,12 +1260,12 @@ point.poker
 positionstack
 pp.ua
 projectlocker.com
+proofline.sh
 prquorum.com
 pterocos
 pubnub.com
 pusher.com
 pythonanywhere.com
-pyup.io
 qase.io
 qualys.com
 quay.io
@@ -1334,15 +1351,16 @@ transfernow
 transifex.com
 transloadit.com
 trello.com
+tridentstack.com
 ttl.sh
+turboSMTP
 twicpics.com
 twist.com
 tyk.io
 uploadcare.com
 uptimetoolbox.com
-usabilityhub.com
 userforge.com
-v0.dev
+v0
 vask
 vatcheckapi.com
 vatlayer
@@ -1372,4 +1390,4 @@ zenhub.com
 zenkit.com
 zilore.com
 zoneedit.com
-zoom.us
+zoom
