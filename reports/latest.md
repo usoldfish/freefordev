@@ -1,7 +1,7 @@
-# 每周巡检报告 2026-11-23
+# 每周巡检报告 2026-11-30
 
 - 检查链接:130 个;疑似失效:0;异常状态:1
-- 上游 free-for.dev 共 1393 条;新增 37,移除 19
+- 上游 free-for.dev 共 1405 条;新增 13,移除 1
 
 ## ⚠️ 异常状态码
 
@@ -9,62 +9,20 @@
 
 ## 🆕 上游新增服务(评估是否收录)
 
-- App Engine
-- Autumn
-- BetaLobby
-- Better Stack Logs
-- BigQuery
-- Chainguard
-- Cloud Build
-- Cloud Firestore
-- Cloud Functions
-- Cloud Pub/Sub
-- Cloud Run
-- Cloud Shell
-- Cloud Storage
-- Compute Engine
-- Context.dev
-- Fivetran
-- FormTango
-- Google Kubernetes Engine
-- Kardinal
-- Lyssna
-- OnlineCompiler.io
-- QRdx
-- Raff
-- Ravion
-- Respan
-- Safety
-- Tigris
-- Umso
-- Upstream
-- Uptimeify
-- addy.io
-- ovh
-- proofline.sh
-- tridentstack.com
-- turboSMTP
-- v0
-- zoom
+- 12happy
+- BuildPulse
+- CodePeel
+- DeviceView
+- IPDatum
+- Mailpassed DMARC monitoring
+- Nomadns
+- Pingaroo
+- SharpSkill
+- TCM Academy Free Tier
+- The Network Tools
+- TradingCalendars
+- file.cafe
 
 ## 🗑️ 上游移除服务(评估是否下架)
 
-- AnonAddy
-- Bearer
-- Exchange Rate API
-- FiveTran
-- Keywords AI
-- LocalCert
-- RequestBin.com
-- SignupVet
-- Tugboat
-- Weights & Biases
-- flightcontrol.dev
-- hyperserve.io
-- landen.co
-- logtail.com
-- ovh.ie
-- pyup.io
-- usabilityhub.com
-- v0.dev
-- zoom.us
+- Toggled.dev

@@ -1,5 +1,6 @@
 1.1.1.1
 10minutemail
+12happy
 1984.is
 360username
 3Cols
@@ -103,6 +104,7 @@ Bubble
 BudiBase
 BugBug
 Bugsink
+BuildPulse
 Buildkite
 Bunny
 Burnermail
@@ -170,6 +172,7 @@ CodeCommit
 CodeFactor
 CodeKeep
 CodeMagic
+CodePeel
 CodePipeline
 CodeTrain
 Codeac.io
@@ -245,6 +248,7 @@ DevNet Academy
 DevOpsLesson
 DevTest Labs
 DevToolLab
+DeviceView
 Dexio
 DhiWise
 Diawi
@@ -427,6 +431,7 @@ IP Geolocation API by ipwho.org
 IP.City
 IP2Location.io
 IP99
+IPDatum
 IPLocate
 IPTrace
 IPinfo
@@ -523,6 +528,7 @@ MailerSend.com
 Maileroo
 Mailjet
 Mailkube
+Mailpassed DMARC monitoring
 Mailtrap.io
 Make
 Makeform
@@ -584,6 +590,7 @@ Network Data Labs
 News API
 Nile
 Nisuform
+Nomadns
 Northflank
 Notebook
 Notification Hubs
@@ -638,6 +645,7 @@ Pika Code Screenshots
 Pin Feed
 Pinata IPFS
 PingWise
+Pingaroo
 Pinggy
 Pingmeter.com
 Pingram.io
@@ -762,6 +770,7 @@ Service Bus
 Sflow
 Shadcn Studio
 Shake
+SharpSkill
 Sharry
 Sherlo
 ShipStatic
@@ -835,6 +844,7 @@ Survicate
 Svix
 Sweego
 SweetUptime
+TCM Academy Free Tier
 TURN
 Tailscale
 Tally.so
@@ -855,6 +865,7 @@ TestTLS.com
 Testspace.com
 Texterify
 The IP API
+The Network Tools
 The Odin Project
 The Vibe Hosting
 Themeselection
@@ -866,7 +877,6 @@ TinyMCE
 Tinybird
 Tinyfish
 Toggl
-Toggled.dev
 Tolgee
 Tomorrow.io Weather API
 ToolJet
@@ -874,6 +884,7 @@ Topscan.me
 TraceLog
 TrackWith Dicloud
 Trackingplan
+TradingCalendars
 Transcript LOL
 Treblle
 Trigger.dev
@@ -1083,6 +1094,7 @@ exchangerate-api.com
 faable.com
 feedback.fish
 figma.com
+file.cafe
 file.io
 filebase.com
 filess.io
