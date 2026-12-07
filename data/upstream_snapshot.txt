@@ -133,6 +133,7 @@ CertPost
 Chainguard
 Chanty.com
 Checkly
+Checkmeup
 Checkout
 Choreo
 ChromeRemoteDesktop
@@ -307,6 +308,7 @@ Export SDK
 Expose
 FOSSA
 FabForm
+FastHook
 Feathery
 Featureflip
 Fibery
@@ -319,6 +321,7 @@ Fizzy
 Flagpool
 Flagsmith
 FlareWarden
+FlatInbox
 Flows
 FluidForms
 FlutLab
@@ -652,6 +655,7 @@ Pingram.io
 Pingzen
 Pingzo
 Pixela
+PlanVortex
 Plane
 Plasmic
 Plunk
@@ -758,6 +762,7 @@ Screen Sharing via Browser
 Screenshot Scout
 ScrumFast
 SeaTable
+SearchVitals
 Seline
 Semaphr
 SendBridge Mail Tester
@@ -801,7 +806,6 @@ SnapEnv
 SnapShooter
 Socket
 Sofodata
-Solo
 SoloLearn
 SonarQube Cloud
 SourceForge
@@ -832,6 +836,7 @@ Sublime Text
 Subscriptions
 Substack
 Sucuri SiteCheck
+Suggix
 Sunrise and Sunset
 Supabase
 Suped
@@ -889,6 +894,7 @@ Transcript LOL
 Treblle
 Trigger.dev
 Trophy
+TrustComponent Monitoring
 Turso by ChiselStrike
 Tuta
 Tweek
@@ -942,6 +948,7 @@ Waitlio
 WaiverCat
 Watchgoose
 Wave Terminal
+WayMatrix
 We.Team
 WeatherXu
 Web3Forms
@@ -960,6 +967,7 @@ WishKit
 WorkOS
 Workers
 Workers KV
+Worklittle
 Wormhole
 WrapPixel
 Wraps
@@ -1349,6 +1357,7 @@ teleretro.com
 temp-mail.io
 testingbot.com
 tesults.com
+textbee.dev
 thumbnail.ws
 tickgit.com
 tilda.cc

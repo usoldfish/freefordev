@@ -1,7 +1,11 @@
-# 每周巡检报告 2026-11-30
+# 每周巡检报告 2026-12-07
 
-- 检查链接:130 个;疑似失效:0;异常状态:1
-- 上游 free-for.dev 共 1405 条;新增 13,移除 1
+- 检查链接:130 个;疑似失效:1;异常状态:1
+- 上游 free-for.dev 共 1414 条;新增 10,移除 1
+
+## ❌ 疑似失效链接(请人工确认)
+
+- [Pipedream](https://pipedream.com)(自动化 / 消息通知)— 状态 503 HTTP Error 503: Service Unavailable
 
 ## ⚠️ 异常状态码
 
@@ -9,20 +13,17 @@
 
 ## 🆕 上游新增服务(评估是否收录)
 
-- 12happy
-- BuildPulse
-- CodePeel
-- DeviceView
-- IPDatum
-- Mailpassed DMARC monitoring
-- Nomadns
-- Pingaroo
-- SharpSkill
-- TCM Academy Free Tier
-- The Network Tools
-- TradingCalendars
-- file.cafe
+- Checkmeup
+- FastHook
+- FlatInbox
+- PlanVortex
+- SearchVitals
+- Suggix
+- TrustComponent Monitoring
+- WayMatrix
+- Worklittle
+- textbee.dev
 
 ## 🗑️ 上游移除服务(评估是否下架)
 
-- Toggled.dev
+- Solo
