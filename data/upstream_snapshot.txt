@@ -6,6 +6,7 @@
 3Cols
 4EVERLAND
 8base.com
+A7s
 APITemplate.io
 APIVerve
 Abby
@@ -50,6 +51,7 @@ Archboard
 Argos
 Arize AX
 Aserto
+AssetFeed
 Atomic Mail
 Auth0
 Authgear
@@ -211,6 +213,7 @@ CraftMyPDF
 CrateDB
 Cronhooks
 Crosswork
+Crystal Ball Markets rates API
 Crystallize
 Cube
 CurlHub
@@ -291,6 +294,7 @@ EmailQo Email Infrastructure Grader
 Emailvalidation.io
 Embrace
 Emitlo
+Emuly
 Enchant
 Engage
 Ente
@@ -343,6 +347,7 @@ Formester.com
 Formfeed
 Formgong
 Forminit
+Formkove
 Formlane
 Forms
 Formspree.io
@@ -428,13 +433,13 @@ Hygger
 Hygraph
 IBM Cloud
 IFTTT
-IP Geolocation
 IP Geolocation API
 IP Geolocation API by ipwho.org
 IP.City
 IP2Location.io
 IP99
 IPDatum
+IPGeolocation.io
 IPLocate
 IPTrace
 IPinfo
@@ -514,6 +519,7 @@ Localhero.ai
 Localit
 Lockitbot
 Loco
+LogFunnel
 LogRocket.com
 LoginLlama
 Logo.dev
@@ -610,7 +616,9 @@ OnlineGDB
 OnlineInterview.io
 OnlineOrNot.com
 OntarioNet.ca CN Test
+Onyxcine PDF API
 OpenAPI3 Designer
+OpenFingerprint
 OpenReplay.com
 OpenRouter
 OpenUptime
@@ -703,6 +711,7 @@ ROIC.ai
 Radmin VPN
 Raff
 Raindrop.io
+Ravenstash
 Ravion
 ReTool
 Reactflow.com
@@ -720,7 +729,6 @@ RemSupp
 Remarkbox
 Rendi
 Repeato
-Replit
 RepoFlow
 RepoForge
 Repohistory
@@ -730,9 +738,11 @@ Requestly
 Resend
 Respan
 Revdoku
+Revecto
 RevenueCat
 ReviveDB
 RightFeature
+Rixl
 Rizamo
 Roadmap.sh
 Rocket.Chat
@@ -807,6 +817,7 @@ SnapShooter
 Socket
 Sofodata
 SoloLearn
+Solta
 SonarQube Cloud
 SourceForge
 Spacelift
@@ -894,6 +905,7 @@ Transcript LOL
 Treblle
 Trigger.dev
 Trophy
+TruVisits
 TrustComponent Monitoring
 Turso by ChiselStrike
 Tuta
@@ -936,11 +948,13 @@ Versionfeeds
 Versoly
 VibeView
 Vidhook
+ViewMend
 Vinktar
 Virgil Security
 Visual Debug
 Visual Studio Code
 Visual Studio Community
+VisualCI
 W3Schools
 WPJack
 Wachete
@@ -1004,6 +1018,7 @@ anon.li Alias
 anon.li Drop
 anvil.works
 apiary.io
+app.page
 appcircle.io
 appsmith
 appveyor.com
@@ -1061,6 +1076,7 @@ cronalive.com
 cronitor.io
 crowdin.com
 crypteron.com
+ctlogs.dev
 currencylayer
 cypress.io
 dAppling Network
@@ -1216,6 +1232,8 @@ mailinator.com
 mailsac.com
 manubes
 mapbox.com
+mapmira.com
+mapricot.com
 maps.stamen.com
 maptiler.com
 marvelapp.com
@@ -1334,6 +1352,7 @@ smartforms.dev
 smartlook.com
 snill.ai
 snippets.uilicious.com
+specgit
 ssllabs.com
 stackblitz.com
 stadiamaps.com
